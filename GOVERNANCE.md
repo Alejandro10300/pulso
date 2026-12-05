@@ -97,16 +97,13 @@ ChuspaPulse uses the following platform support tiers.
 ### 4.2 Platform support matrix
 
 | Operating system / Architecture | Tier | Status | Notes |
-
 |---|---|---|---|
-
 | Linux x86_64 (Kernel 5.4+) | Tier 1 | Supported | Primary development and validation platform. |
-
 | Windows 10/11 x86_64 | Tier 2 | In development | Some native collectors exist, but they are not fully integrated into the main execution flow. |
-
-| ARM64 | Tier 2 | Best effort | Support depends on the operating system, available native implementations, and validation environment. |
-
+| ARM64 | Tier 2 | Best effort | Compatibility depends on the operating system, available native implementations, and validation resources. |
 | macOS 12+ | Unsupported | Not supported | Native collectors and platform integration are not currently maintained. |
+
+**ARM64 support clarification:** ARM64 is classified as Tier 2 under a best-effort compatibility policy. However, it is not currently listed as an officially supported architecture in the platform matrix of `README.md`. This classification does not guarantee support. Validation depends on available test environments and verified implementations. The platform support status declared in `README.md` remains unchanged.
 
 ### 4.3 Platform support considerations
 
